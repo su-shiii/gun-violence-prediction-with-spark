@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.FeatureHasher","timestamp":1761774858960,"sparkVersion":"3.5.1","uid":"FeatureHasher_1650e3160470","paramMap":{"outputCol":"city_or_county_hashed","inputCols":["city_or_county"],"numFeatures":128},"defaultParamMap":{"outputCol":"FeatureHasher_1650e3160470__output","numFeatures":262144}}
