@@ -13,4 +13,4 @@ derby.log
 .ipynb_checkpoints/
 *.iml
 .idea/
-spark/
+spark/spark-3.5.1-bin-hadoop3.tgz
